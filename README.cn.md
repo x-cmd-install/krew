@@ -48,7 +48,7 @@ x install krew
 
 ## 流行度
 
-- **Star**: 7,056 · **Fork**: 413 · **开放 issue**: 391 · **贡献者**: 521
+- **Star**: 7,056 · **Fork**: 414 · **开放 issue**: 391 · **贡献者**: 521
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install krew
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 0 | 2 | 5 | 1 | 1 | 3 |
-| 90d | 2026-09-12 | 0 | 3 | 6 | 1 | 2 | 4 |
-| last180d | 2026-06-14 | 0 | 4 | 7 | 2 | 2 | 4 |
-| 360d | 2025-12-16 | 1 | 10 | 7 | 4 | 4 | 11 |
-| last720d | 2024-12-21 | 2 | 17 | 7 | 15 | 4 | 20 |
+| 30d | 2026-11-12 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-13 | 0 | 2 | 5 | 1 | 1 | 3 |
+| 90d | 2026-09-13 | 0 | 3 | 6 | 1 | 2 | 4 |
+| last180d | 2026-06-15 | 0 | 4 | 7 | 2 | 2 | 4 |
+| 360d | 2025-12-17 | 1 | 10 | 7 | 4 | 4 | 11 |
+| last720d | 2024-12-22 | 2 | 17 | 7 | 15 | 4 | 20 |
 
 ## Release 资产
 
@@ -87,6 +87,16 @@ x install krew
 | [krew.exe.sha256](https://github.com/kubernetes-sigs/krew/releases/download/v0.5.0/krew.exe.sha256) | 65 B | `other` |
 | [krew.yaml](https://github.com/kubernetes-sigs/krew/releases/download/v0.5.0/krew.yaml) | 3.5 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/krew) 上共有 **20** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.5.0` | ✅ latest |
+| Homebrew | `0.5.0` | ✅ latest |
+| Nix unstable | `0.5.0` | ✅ latest |
+
 ## 改进这些数据
 
 krew 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `krew` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +106,4 @@ krew 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T13:46:18Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T13:44:04Z._
