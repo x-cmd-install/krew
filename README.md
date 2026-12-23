@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 2 | 6 | 1 | 1 | 0 |
-| 90d | 2026-09-23 | 0 | 2 | 8 | 1 | 2 | 3 |
-| last180d | 2026-06-25 | 0 | 4 | 9 | 2 | 2 | 4 |
-| 360d | 2025-12-27 | 1 | 10 | 9 | 5 | 3 | 11 |
-| last720d | 2025-01-01 | 2 | 17 | 9 | 16 | 3 | 20 |
+| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 2 | 6 | 1 | 1 | 0 |
+| 90d | 2026-09-24 | 0 | 2 | 8 | 1 | 1 | 3 |
+| last180d | 2026-06-26 | 0 | 4 | 9 | 2 | 2 | 4 |
+| 360d | 2025-12-28 | 1 | 10 | 9 | 5 | 3 | 11 |
+| last720d | 2025-01-02 | 2 | 17 | 9 | 16 | 3 | 20 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for krew lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:37:44Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:51:12Z._
