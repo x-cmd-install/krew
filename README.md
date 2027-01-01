@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,061 · **Forks**: 417 · **Open issues**: 392 · **Contributors**: 523
+- **Stars**: 7,060 · **Forks**: 417 · **Open issues**: 392 · **Contributors**: 523
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 8 | 0 | 2 | 0 |
-| 90d | 2026-10-02 | 0 | 2 | 9 | 1 | 2 | 3 |
-| last180d | 2026-07-04 | 0 | 4 | 11 | 2 | 3 | 4 |
-| 360d | 2026-01-05 | 1 | 10 | 11 | 6 | 3 | 11 |
-| last720d | 2025-01-10 | 2 | 17 | 11 | 17 | 3 | 20 |
+| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 8 | 0 | 2 | 0 |
+| 90d | 2026-10-03 | 0 | 2 | 9 | 1 | 2 | 3 |
+| last180d | 2026-07-05 | 0 | 4 | 11 | 2 | 3 | 4 |
+| 360d | 2026-01-06 | 1 | 10 | 11 | 6 | 3 | 11 |
+| last720d | 2025-01-11 | 2 | 17 | 11 | 17 | 3 | 20 |
 
 ## Release assets
 
@@ -87,16 +87,6 @@ Lowest-scoring checks:
 | [krew.exe.sha256](https://github.com/kubernetes-sigs/krew/releases/download/v0.5.0/krew.exe.sha256) | 65 B | `other` |
 | [krew.yaml](https://github.com/kubernetes-sigs/krew/releases/download/v0.5.0/krew.yaml) | 3.5 KiB | `other` |
 
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/krew). **11** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.5.0` | ✅ latest |
-| Homebrew | `0.5.0` | ✅ latest |
-| Nix unstable | `0.5.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for krew lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `krew` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +96,4 @@ Install metadata for krew lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:02:56Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T05:26:32Z._
